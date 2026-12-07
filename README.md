@@ -1,185 +1,131 @@
-<<<<<<< HEAD
-# Siddhi Constructions
-
-Desktop-first React website for Siddhi Constructions, built with Vite. The page follows the supplied reference layout and uses locally stored project, leadership, award, and client images.
-
-## Development
-
-```sh
-=======
 <div align="center">
-
   <img src="https://readme-typing-svg.demolab.com?font=Red+Hat+Display&weight=700&size=26&duration=2600&pause=900&color=D4312A&center=true&vCenter=true&width=760&lines=Engineering+spaces+that+endure.;Building+vision+into+every+foundation.;Shaping+tomorrow%2C+one+structure+at+a+time." alt="Siddhi Constructions brand statement" />
-
-  # Siddhi Constructions
-
-  ### Built on experience. Designed for what’s next.
-
-  A polished digital home for a Surat civil contractor established in **1986**—bringing its people, capabilities, projects, and legacy into one considered experience.
-
-  <a href="#bring-the-project-to-life">Get started</a> · <a href="#explore-the-website">Explore the experience</a> · <a href="#project-documentation">Read the blueprint</a>
-
-</div>
-
-<br />
-
-> **A digital foundation for a construction brand with momentum.** The site combines a confident, media-led visual language with clear paths into Siddhi Constructions’ work, people, credentials, and contact journey.
-
-<div align="center">
-
-`React 19` &nbsp; `Vite 8` &nbsp; `Tailwind CSS v4` &nbsp; `Swiper 14`
-
+  <h1>Siddhi Constructions</h1>
+  <h3>Built on experience. Designed for what's next.</h3>
+  <p>A responsive construction website recreation built with React, Vite, Tailwind CSS, and Swiper.</p>
+  <p><a href="#getting-started">Get started</a> · <a href="#features">Features</a> · <a href="#project-documentation">Documentation</a></p>
 </div>
 
 ---
 
-## 🏗️ Building Beyond Expectations
+## Overview
 
-This repository contains the client-rendered Siddhi Constructions marketing website. It presents a construction practice through an editorial, responsive interface: a strong brand opening, company story, services, selected work, leadership, impact figures, recognitions, client connections, and clear contact calls to action.
+A personal frontend clone project inspired by Siddhi Constructions, a Surat civil contractor established in 1986. The website recreates a media-led brand experience showcasing services, projects, leadership, achievements, awards, and clients.
 
-The project currently includes a focused Home experience and a dedicated About Us page. It is intentionally a frontend experience—there is no local API, CMS, form-submission service, deployment configuration, or backend in this repository.
+The project includes Home and About Us pages. It is a client-rendered frontend implementation, not an official company website or a full-stack application. No backend, CMS, or form-submission service is included.
 
-## ✨ The Digital Experience
+## Features
 
-| Experience | What it delivers |
-| :-- | :-- |
-| **A memorable arrival** | Autoplaying muted hero video with poster fallback and an accessible sound control. |
-| **Stories in motion** | Swiper-driven carousels for company imagery, projects, awards, and the About Us gallery. |
-| **A guided project view** | Project-category selection paired with external project destinations. |
-| **Meaningful interaction** | Sticky navigation, project/media menus, mobile drawer submenus, scroll progress, and a back-to-top control. |
-| **Impact that feels tangible** | Reveal transitions and in-view statistics, including the approved rolling **40+ years of experience** counter. |
-| **A considered About journey** | Keyboard-accessible Mission/Vision tabs, core-feature cards, and a user-triggered video dialog. |
+| Feature | Description |
+| :--- | :--- |
+| Hero video | Muted autoplay video, poster fallback, and sound control. |
+| Interactive carousels | Swiper-powered project, award, company, and gallery sliders. |
+| Project navigation | Category selection and external project links. |
+| Responsive navigation | Sticky header, dropdown menus, and mobile drawer submenus. |
+| Scroll interactions | Reveal animations, scroll progress, and back-to-top control. |
+| Animated statistics | Rolling counters, including the 40+ years of experience display. |
+| About Us | Mission/Vision tabs, feature cards, gallery, and video dialog. |
+| Accessibility | Labelled controls, keyboard-friendly tabs, media fallbacks, and reduced-motion support. |
 
-## ⚙️ Technology Behind the Build
+## Technology Stack
 
-| Layer | Verified choice | Role in the build |
-| :-- | :-- | :-- |
-| UI | React `19.3.1` + React DOM | Component-based interface rendering. |
-| Tooling | Vite `8.3.6` + React plugin | Fast local development and production bundling. |
-| Styling | Tailwind CSS `4.3.5` + custom CSS | Utilities alongside precision layout, responsive, and interaction rules. |
-| Motion & slides | Swiper `14.4.0` | Carousels across key content moments. |
-| Quality | ESLint `10.14.0` | Linting with React hooks and refresh support. |
+| Technology | Purpose |
+| :--- | :--- |
+| React | Component-based user interface. |
+| React DOM | Client-side rendering. |
+| Vite | Development server and production bundling. |
+| Tailwind CSS v4 | Utility-first styling and responsive layouts. |
+| Custom CSS | Design tokens, animations, and precise layout styling. |
+| Swiper | Interactive sliders and carousels. |
+| ESLint | Code quality and React linting. |
 
-> **Design palette:** Siddhi red `#D4312A` · deep charcoal `#1E1E20` · paper `#EFECE7` · ink `#131313`
+## Website Pages
 
-## 🧭 Explore the Website
+| Route | Implemented sections |
+| :--- | :--- |
+| `/` | Hero, company overview, services, projects, leadership, statistics, awards, clients, contact CTA, and footer. |
+| `/about-us` | Introduction, gallery, Mission/Vision tabs, core features, video dialog, and contact CTA. |
 
-| Route | Implemented areas |
-| :-- | :-- |
-| `/` | Hero, company overview, services, project carousel, leadership, impact metrics, awards, clients, contact CTA, footer, and scroll-progress control. |
-| `/about-us` | Introduction, image gallery, Mission/Vision tabs, core-feature area, video dialog, CTA, and shared site chrome. |
-
-## 📐 Inside the Blueprint
+## Project Structure
 
 ```text
 src/
 ├── assets/
-│   ├── images/              # Bundled visual media
-│   └── videos/              # Hero video media
+│   ├── images/
+│   └── videos/
 ├── components/
-│   ├── animations/          # CountUp digit-reel component
-│   ├── common/              # Shared controls and section UI
-│   ├── layout/              # Header and Footer
-│   └── sections/            # Home-page feature sections
-├── data/                    # Shared site content
-├── hooks/                   # Reveal and count-up behavior
-├── pages/                   # HomePage and AboutUsPage
-├── styles/site.css          # Tokens, layouts, components, breakpoints
-├── App.jsx                  # Lightweight pathname-based entry
-├── index.css                # Tailwind entry and shared keyframes
-└── main.jsx                 # React bootstrap
-
-public/                      # Static favicon and icons
-docs/                        # Product, design, architecture, and project records
+│   ├── animations/
+│   ├── common/
+│   ├── layout/
+│   └── sections/
+├── data/
+├── hooks/
+├── pages/
+├── styles/
+│   └── site.css
+├── App.jsx
+├── index.css
+└── main.jsx
+public/
+docs/
 ```
 
-## 🚧 Bring the Project to Life
+## Getting Started
 
-**Prerequisite:** a current Node.js installation with npm.
+Prerequisite: a Node.js version compatible with the project's Vite version, and npm.
+
+Clone the repository, open its directory, and install dependencies:
 
 ```bash
-# Clone the repository, then enter its directory
->>>>>>> 8fa6e0c6936f0fe5c5ff52c78d86ef6782161b00
 npm install
 npm run dev
 ```
 
-<<<<<<< HEAD
-## Validation
+Open the local URL printed by Vite in your browser.
 
-```sh
-npm run lint
-=======
-Vite will print the local development URL. In this Windows PowerShell workspace, use `npm.cmd run <script>` if execution policy prevents direct `npm` invocation.
+## Available Scripts
 
-To create and preview an optimized bundle:
-
-```bash
->>>>>>> 8fa6e0c6936f0fe5c5ff52c78d86ef6782161b00
-npm run build
-npm run preview
-```
-
-<<<<<<< HEAD
-## Structure
-
-- `src/components/layout` — site header and footer
-- `src/components/sections` — homepage sections
-- `src/components/common` and `src/components/animations` — reusable UI and motion
-- `src/data` — project, service, award, and client content
-- `src/assets/images` and `src/assets/videos` — media assets
-- `src/hooks`, `src/utils`, and `src/styles` — shared behavior and styling
-=======
-> `vite build` writes the production output to `dist/`.
-
-## 🧰 Developer Toolkit
-
-| Command | Purpose |
-| :-- | :-- |
-| `npm run dev` | Start the Vite development server. |
+| Command | Description |
+| :--- | :--- |
+| `npm install` | Install project dependencies. |
+| `npm run dev` | Start the development server. |
+| `npm run lint` | Run ESLint checks. |
 | `npm run build` | Generate the production bundle in `dist/`. |
-| `npm run lint` | Run ESLint across the project. |
-| `npm run preview` | Serve the production build locally. |
+| `npm run preview` | Preview the production build locally. |
 
-## 🎨 Design Philosophy
+On Windows PowerShell, use `npm.cmd run dev` (or the corresponding script) if execution policy blocks npm.
 
-The interface is built to feel as deliberate as the brand it represents: warm paper surfaces, high-contrast charcoal foundations, and Siddhi red used as a decisive accent rather than decoration. Inter supports clear everyday reading; Red Hat Display and Gantari give key headings their structural presence.
+## Design System
 
-- **Responsive by design:** desktop, tablet, and mobile rules adapt layouts across the site’s defined breakpoints.
-- **Motion with purpose:** reveals, sliders, counters, and progress feedback create rhythm; the existing UI honours reduced-motion preferences.
-- **Precision where it matters:** Tailwind supports local utilities while scoped CSS governs design tokens, Swiper presentation, complex interactions, and exact responsive behavior.
-- **Accessible foundations:** semantic headings, alt text, labelled controls, keyboard-friendly tabs, and sensible media fallbacks are part of the implementation.
+| Token | Value |
+| :--- | :--- |
+| Primary red | `#D4312A` |
+| Charcoal | `#1E1E20` |
+| Paper | `#EFECE7` |
+| Ink | `#131313` |
+| Typography | Inter, Red Hat Display, Gantari |
 
-## 📚 Project Documentation
+The interface uses responsive layouts, reusable components, purposeful motion, and locally bundled media assets.
 
-The six documents in [`docs/`](./docs/) preserve the decisions behind the experience and provide a practical handoff point for future work.
+## Project Documentation
 
-| Document | Use it for |
-| :-- | :-- |
-| [`prd.md`](./docs/prd.md) | Product purpose, audiences, requirements, implemented experience, and known limitations. |
-| [`architecture.md`](./docs/architecture.md) | Stack, application composition, data and behavior flow, media strategy, and build notes. |
-| [`rules.md`](./docs/rules.md) | Scope safeguards, engineering conventions, accessibility expectations, and verification practices. |
-| [`design.md`](./docs/design.md) | Verified visual tokens, typography, layouts, responsive rules, and interaction details. |
-| [`task.md`](./docs/task.md) | Completed work, pending QA, and a reusable task-tracking format. |
-| [`memory.md`](./docs/memory.md) | Evidence-based implementation history, lessons, and safeguards for future changes. |
+| Document | Description |
+| :--- | :--- |
+| [PRD](./docs/prd.md) | Product requirements, scope, and limitations. |
+| [Architecture](./docs/architecture.md) | Application structure, stack, and data flow. |
+| [Rules](./docs/rules.md) | Engineering conventions and accessibility guidelines. |
+| [Design](./docs/design.md) | Visual tokens, typography, and responsive behavior. |
+| [Tasks](./docs/task.md) | Completed work and pending quality checks. |
+| [Memory](./docs/memory.md) | Implementation history and lessons learned. |
 
-## 🏁 Built for What’s Next
+## Project Status
 
-The core brand experience is in place: Home and About Us are implemented, the site is responsive, and the main navigation, media, carousels, metric animation, and contact pathways are present.
-
-The next careful steps are already clear: full visual-regression comparison, an accessibility audit, a content-encoding review, and dedicated About-page reference comparison. No automated test suite is configured today; ESLint and the production build are the current validation path.
+The Home and About Us pages and their core frontend interactions are implemented. Further work includes visual-regression checks, accessibility auditing, content-encoding review, and reference-layout comparison. No automated test suite is currently configured; linting and production builds are the available validation commands.
 
 ---
 
 <div align="center">
-
-### Siddhi Constructions
-
-**Solid foundations. Clear vision. Lasting impact.**
-
-<sub>Crafted as a digital expression of the Siddhi Constructions brand.</sub>
-
+  <h3>Siddhi Constructions</h3>
+  <p><strong>Solid foundations. Clear vision. Lasting impact.</strong></p>
+  <sub>Personal frontend recreation for learning and portfolio purposes.</sub>
 </div>
->>>>>>> 8fa6e0c6936f0fe5c5ff52c78d86ef6782161b00
-#   s i d d h i - C o n s t r u c t i o n  
- 
